@@ -1,0 +1,22 @@
+{
+  "name": "TheLastEvidence.Editor",
+  "rootNamespace": "TheLastEvidence.Editor",
+  "references": [
+    "TheLastEvidence.Core",
+    "TheLastEvidence.Gameplay",
+    "Unity.Cinemachine",
+    "Unity.AI.Navigation",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

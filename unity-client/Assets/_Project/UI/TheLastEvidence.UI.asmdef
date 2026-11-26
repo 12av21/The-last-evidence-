@@ -1,0 +1,20 @@
+{
+  "name": "TheLastEvidence.UI",
+  "rootNamespace": "TheLastEvidence.UI",
+  "references": [
+    "TheLastEvidence.Core",
+    "TheLastEvidence.Networking",
+    "TheLastEvidence.Gameplay",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

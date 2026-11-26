@@ -1,0 +1,11 @@
+# Modular Backend Services (Phase 12 Implementation)
+- `auth/` — Firebase Authentication ID token verification & session middleware
+- `profiles/` — Player profile retrieval & display metadata
+- `inventory/` — Cosmetic ownership, equipping & validation
+- `matchmaking/` — Redis-backed 6-player queue, private room codes, friend invites, readiness
+- `matches/` — Dedicated-server match lifecycle & audit persistence
+- `leaderboards/` — Redis sorted sets & seasonal snapshots
+- `achievements/` — Server-verified progression & unlocks
+- `purchases/` — Google Play receipt validation
+- `reports/` — Player reporting & moderation queue
+- `account/` — Account deletion, privacy export, suspension status

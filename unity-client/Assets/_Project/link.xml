@@ -1,0 +1,11 @@
+<linker>
+  <assembly fullname="TheLastEvidence.Core" preserve="all" />
+  <assembly fullname="TheLastEvidence.Networking" preserve="all" />
+  <assembly fullname="TheLastEvidence.Gameplay" preserve="all" />
+  <assembly fullname="TheLastEvidence.UI" preserve="all" />
+  <assembly fullname="UnityEngine.AIModule" preserve="all" />
+  <assembly fullname="UnityEngine.CoreModule">
+    <type fullname="UnityEngine.PlayerPrefs" preserve="all" />
+    <type fullname="UnityEngine.JsonUtility" preserve="all" />
+  </assembly>
+</linker>

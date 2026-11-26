@@ -1,0 +1,6 @@
+{
+  "name": "The Last Evidence",
+  "description": "Multiplayer 3D social deduction and forensic detective Android game set in Billionaire Mansion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

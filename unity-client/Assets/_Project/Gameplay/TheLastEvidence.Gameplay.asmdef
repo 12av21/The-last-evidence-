@@ -1,0 +1,20 @@
+{
+  "name": "TheLastEvidence.Gameplay",
+  "rootNamespace": "TheLastEvidence.Gameplay",
+  "references": [
+    "TheLastEvidence.Core",
+    "TheLastEvidence.Networking",
+    "Unity.InputSystem",
+    "Unity.Cinemachine",
+    "Unity.AI.Navigation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
