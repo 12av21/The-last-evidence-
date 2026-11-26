@@ -8,33 +8,36 @@ import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
-private val DarkColorScheme =
-  darkColorScheme(primary = Purple80, secondary = PurpleGrey80, tertiary = Pink80)
+private val MansionDarkColorScheme = darkColorScheme(
+  primary = Color(0xFFE2B857),
+  onPrimary = Color(0xFF1E1705),
+  primaryContainer = Color(0xFF3E3010),
+  onPrimaryContainer = Color(0xFFFBE6A2),
+  secondary = Color(0xFF5EEAD4),
+  onSecondary = Color(0xFF042F2E),
+  background = Color(0xFF0D1117),
+  onBackground = Color(0xFFE6EDF3),
+  surface = Color(0xFF161B22),
+  onSurface = Color(0xFFE6EDF3),
+  surfaceVariant = Color(0xFF21262D),
+  onSurfaceVariant = Color(0xFFA5B1C2)
+)
 
-private val LightColorScheme =
-  lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40,
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
-  )
+private val MansionLightColorScheme = lightColorScheme(
+  primary = Color(0xFF8C6200),
+  onPrimary = Color.White,
+  secondary = Color(0xFF0F766E),
+  background = Color(0xFFF6F8FA),
+  surface = Color.White
+)
 
 @Composable
 fun MyApplicationTheme(
-  darkTheme: Boolean = isSystemInDarkTheme(),
-  // Dynamic color is available on Android 12+
-  dynamicColor: Boolean = true,
+  darkTheme: Boolean = true,
+  dynamicColor: Boolean = false,
   content: @Composable () -> Unit,
 ) {
   val colorScheme =
@@ -43,9 +46,8 @@ fun MyApplicationTheme(
         val context = LocalContext.current
         if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
       }
-
-      darkTheme -> DarkColorScheme
-      else -> LightColorScheme
+      darkTheme -> MansionDarkColorScheme
+      else -> MansionLightColorScheme
     }
 
   MaterialTheme(colorScheme = colorScheme, typography = Typography, content = content)

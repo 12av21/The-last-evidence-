@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">The Last Evidence</string>
+    <string name="subtitle_tagline">6-Player 3D Social Deduction • Unity 6 + Node.js</string>
+    <string name="backend_status_title">Live Backend API</string>
+    <string name="btn_refresh_backend">Ping Backend</string>
+    <string name="btn_test_queue">Join Match Queue</string>
+    <string name="unity_notice_title">Unity 6 3D Client Export</string>
+    <string name="unity_notice_body">Open /unity-client in Unity 6 (6000.0.23f1) to build and play the full 3D Billionaire Mansion experience with Photon Fusion 2, URP 17, and Cinemachine 3.</string>
+    <string name="mansion_overview_title">Billionaire Mansion (14 Zones • 1v5)</string>
 </resources>
